@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- One line per module. The go command reads these tags even from the 404
+     page, so every package path under a module resolves without a file. -->
+<meta name="go-import" content="go.seamlessconnect.org/seamless git https://github.com/seamless-connect/seamless">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>go.seamlessconnect.org</title>
+<script>
+  // People who open an import path in a browser go to its documentation.
+  var path = location.pathname.replace(/\/+$/, "");
+  location.replace(path.indexOf("/seamless") === 0
+    ? "https://pkg.go.dev/go.seamlessconnect.org" + path
+    : "https://seamlessconnect.org/");
+</script>
+</head>
+<body>
+<p>Go modules of <a href="https://seamlessconnect.org/">Seamless Connect</a>:
+<a href="https://pkg.go.dev/go.seamlessconnect.org/seamless">go.seamlessconnect.org/seamless</a>
+(<a href="https://github.com/seamless-connect/seamless">source</a>).</p>
+</body>
+</html>
